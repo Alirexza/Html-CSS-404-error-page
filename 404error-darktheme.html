@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 - صفحه یافت نشد</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0F172A,#1E293B);
+    color:#fff;
+    overflow:hidden;
+    position:relative;
+}
+
+.container{
+    text-align:center;
+    padding:2rem;
+    max-width:700px;
+    z-index:2;
+}
+
+.error-code{
+    font-size:clamp(7rem,18vw,14rem);
+    font-weight:900;
+    line-height:1;
+    background:linear-gradient(90deg,#38BDF8,#8B5CF6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:float 3s ease-in-out infinite;
+}
+
+.title{
+    font-size:2.2rem;
+    font-weight:900;
+    margin:1rem 0;
+}
+
+.description{
+    color:#CBD5E1;
+    font-size:1.15rem;
+    font-weight:700;
+    line-height:2;
+    margin-bottom:2rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:linear-gradient(90deg,#38BDF8,#8B5CF6);
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:800;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 30px rgba(139,92,246,.35);
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(100px);
+    opacity:.35;
+    z-index:1;
+}
+
+.circle1{
+    width:300px;
+    height:300px;
+    background:#8B5CF6;
+    top:-80px;
+    right:-80px;
+}
+
+.circle2{
+    width:350px;
+    height:350px;
+    background:#38BDF8;
+    bottom:-120px;
+    left:-120px;
+}
+
+.credit{
+    position:fixed;
+    bottom:20px;
+    width:100%;
+    text-align:center;
+    font-size:14px;
+    font-weight:800;
+    color:rgba(255,255,255,.65);
+    letter-spacing:.5px;
+}
+
+.credit span{
+    background:linear-gradient(90deg,#38BDF8,#8B5CF6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+
+<div class="container">
+    <div class="error-code">404</div>
+
+    <h1 class="title">صفحه مورد نظر یافت نشد</h1>
+
+    <p class="description">
+        متأسفانه صفحه‌ای که به دنبال آن هستید در دسترس نیست.
+        ممکن است آدرس وارد شده اشتباه باشد یا این صفحه حذف شده باشد.
+    </p>
+
+    <a href="/" class="btn">بازگشت به صفحه اصلی</a>
+</div>
+
+<div class="credit">
+    Design & Developed by <span>Alireza Deghani</span>
+</div>
+
+</body>
+</html>
